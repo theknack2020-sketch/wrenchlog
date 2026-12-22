@@ -1,0 +1,6 @@
+# Internal planning notes stay in the repository but are not published on the website.
+exclude:
+  - appstore-metadata.md
+  - competitive-analysis.md
+  - quality-gate-report.md
+  - retention-conversion-plan.md
